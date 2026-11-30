@@ -57,11 +57,11 @@
   "devDependencies": {
     "@podman-desktop/api": "1.31.0",
     "@types/node": "^24",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@vitest/coverage-v8": "^5.1.2",
     "prettier": "^3.10.1",
     "typescript": "6.0.3",
     "vite": "^8.4.0",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   },
   "dependencies": {
     "semver": "^7.8.6"
