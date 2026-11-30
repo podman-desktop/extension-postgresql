@@ -290,8 +290,8 @@ importers:
         specifier: ^7.3.1
         version: 7.3.1
       '@podman-desktop/ui-svelte':
-        specifier: 1.30.7
-        version: 1.30.7(svelte-fa@4.0.4(svelte@5.59.2(@typescript-eslint/types@8.72.2)))(svelte@5.59.2(@typescript-eslint/types@8.72.2))
+        specifier: 1.31.0
+        version: 1.31.0(svelte-fa@4.0.4(svelte@5.59.2(@typescript-eslint/types@8.72.2)))(svelte@5.59.2(@typescript-eslint/types@8.72.2))
       '@sveltejs/vite-plugin-svelte':
         specifier: 7.3.2
         version: 7.3.2(svelte@5.59.2(@typescript-eslint/types@8.72.2))(vite@8.4.0(@types/node@24.19.2)(esbuild@0.28.1)(jiti@2.7.0)(yaml@2.9.1))
@@ -706,8 +706,8 @@ packages:
     peerDependencies:
       eslint: '>=10'
 
-  '@podman-desktop/ui-svelte@1.30.7':
-    resolution: {integrity: sha512-TjL6PtXUoqFbWuzr31LGxwkuR1xyUIx89EyO+K5D3tD2PNpSb3mNZ1HaWtnnkOQaua0ZhI8KXxrUwtMNxP1LIQ==}
+  '@podman-desktop/ui-svelte@1.31.0':
+    resolution: {integrity: sha512-+au2SWNBIvzfubSLsC+gFyt0QdR492Vqv16chspVuNFcsqHVe2BG/EJywatXJYDlQ4g3mF8xsWxHvyEd2cW6mA==}
     peerDependencies:
       svelte: ^4.0.0 || ^5.0.0
       svelte-fa: ^4.0.0
@@ -2607,7 +2607,7 @@ snapshots:
     dependencies:
       eslint: 10.15.0(jiti@2.7.0)(supports-color@10.2.2)
 
-  '@podman-desktop/ui-svelte@1.30.7(svelte-fa@4.0.4(svelte@5.59.2(@typescript-eslint/types@8.72.2)))(svelte@5.59.2(@typescript-eslint/types@8.72.2))':
+  '@podman-desktop/ui-svelte@1.31.0(svelte-fa@4.0.4(svelte@5.59.2(@typescript-eslint/types@8.72.2)))(svelte@5.59.2(@typescript-eslint/types@8.72.2))':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@fortawesome/fontawesome-free': 7.3.1
