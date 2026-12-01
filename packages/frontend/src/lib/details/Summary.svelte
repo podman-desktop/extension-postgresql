@@ -40,7 +40,9 @@ async function getStrings(service: Service) {
             <button
               on:click={() => {
                 kvClear = !kvClear;
-              }}><Fa icon={kvClear ? faEyeSlash : faEye} /></button>
+              }}>
+              <Fa icon={kvClear ? faEyeSlash : faEye} />
+            </button>
           </div>
 
           <span class="text-sm text-[var(--pd-content-card-text)]">URI string</span>
@@ -52,7 +54,9 @@ async function getStrings(service: Service) {
             <button
               on:click={() => {
                 uriClear = !uriClear;
-              }}><Fa icon={uriClear ? faEyeSlash : faEye} /></button>
+              }}>
+              <Fa icon={uriClear ? faEyeSlash : faEye} />
+            </button>
           </div>
         </div>
       </div>
