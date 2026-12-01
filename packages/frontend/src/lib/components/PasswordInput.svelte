@@ -41,8 +41,8 @@ async function onShowHide() {
       class="px-1 cursor-pointer text-[var(--pd-input-field-stroke)] group-hover:text-[var(--pd-input-field-hover-stroke)] group-focus-within:text-[var(--pd-input-field-hover-stroke)]"
       class:hidden={!password || readonly}
       aria-label="show/hide"
-      on:click={onShowHide}
-      >{#if passwordHidden}
+      on:click={onShowHide}>
+      {#if passwordHidden}
         <Fa icon={faEye} />
       {:else}
         <Fa icon={faEyeSlash} />

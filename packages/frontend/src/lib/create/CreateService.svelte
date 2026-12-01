@@ -142,8 +142,9 @@ function addScript(type: 'sql' | 'sh') {
 
             <Route path="/basic" breadcrumb="Basic">
               <div>
-                <label for="nameInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                  >Name *</label>
+                <label for="nameInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                  Name *
+                </label>
 
                 <div class="flex flex-row items-center">
                   <Input
@@ -158,8 +159,9 @@ function addScript(type: 'sql' | 'sh') {
               </div>
 
               <div>
-                <label for="imageInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                  >Image *</label>
+                <label for="imageInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                  Image *
+                </label>
 
                 <div class="flex flex-row items-center">
                   <Dropdown
@@ -181,8 +183,9 @@ function addScript(type: 'sql' | 'sh') {
               </div>
 
               <div>
-                <label for="localPort" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                  >Local port *</label>
+                <label for="localPort" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                  Local port *
+                </label>
                 <div>
                   <NumberInput
                     type="integer"
@@ -196,8 +199,9 @@ function addScript(type: 'sql' | 'sh') {
               </div>
 
               <div>
-                <label for="databaseName" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                  >Database name</label>
+                <label for="databaseName" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                  Database name
+                </label>
                 <div>
                   <Input
                     bind:value={databaseName}
@@ -212,8 +216,9 @@ function addScript(type: 'sql' | 'sh') {
 
               <div class="flex flex-row space-x-4">
                 <div class="flex-1">
-                  <label for="userInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                    >User</label>
+                  <label for="userInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                    User
+                  </label>
                   <div>
                     <Input
                       bind:value={user}
@@ -227,8 +232,9 @@ function addScript(type: 'sql' | 'sh') {
                 </div>
 
                 <div class="flex-1">
-                  <label for="pwdInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                    >Password *</label>
+                  <label for="pwdInput" class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                    Password *
+                  </label>
                   <div>
                     <PasswordInput
                       bind:password={password}
@@ -266,15 +272,17 @@ function addScript(type: 'sql' | 'sh') {
             <Route path="/pgadmin" breadcrumb="PgAdmin">
               <div class="flex flex-col space-y-4 w-full">
                 <div class="flex flex-row items-center">
-                  <Checkbox bind:checked={pgadmin} class="w-full" name="pgadmin" id="pgadmin" required
-                    >Start a container with PgAdmin, in the same Pod, to access the service</Checkbox>
+                  <Checkbox bind:checked={pgadmin} class="w-full" name="pgadmin" id="pgadmin" required>
+                    Start a container with PgAdmin, in the same Pod, to access the service
+                  </Checkbox>
                 </div>
 
                 <div>
                   <label
                     for="pgAdminLocalPort"
-                    class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]"
-                    >Admin Local port *</label>
+                    class="block mb-2 font-semibold text-[var(--pd-content-card-header-text)]">
+                    Admin Local port *
+                  </label>
                   <div>
                     <NumberInput
                       type="integer"
