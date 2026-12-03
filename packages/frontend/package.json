@@ -36,7 +36,7 @@
     "@types/humanize-duration": "^3.27.4",
     "@types/node": "^24",
     "filesize": "^11.0.35",
-    "humanize-duration": "^3.36.0",
+    "humanize-duration": "^3.36.1",
     "jsdom": "^31.0.1",
     "moment": "^2.31.0",
     "prettier": "^3.10.1",
