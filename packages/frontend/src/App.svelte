@@ -32,7 +32,7 @@ onMount(() => {
 -->
 <main class="flex flex-col w-screen h-screen overflow-hidden bg-[var(--pd-content-bg)]">
   <div class="flex flex-row w-full h-full overflow-hidden">
-    <Route path="/*" breadcrumb="PostgreSQL" isAppMounted={isMounted} let:meta>
+    <Route path="/*" breadcrumb="PostgreSQL" isAppMounted={isMounted}>
       <Route path="/" breadcrumb="Services Page">
         <Services />
       </Route>
