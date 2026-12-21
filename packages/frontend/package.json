@@ -35,7 +35,7 @@
     "@tsconfig/svelte": "^5.0.9",
     "@types/humanize-duration": "^3.27.4",
     "@types/node": "^24",
-    "filesize": "^11.0.36",
+    "filesize": "^11.0.37",
     "humanize-duration": "^3.36.1",
     "jsdom": "^31.3.0",
     "moment": "^2.31.0",
