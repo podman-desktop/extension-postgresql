@@ -16,11 +16,12 @@
  * SPDX-License-Identifier: Apache-2.0
  ***********************************************************************/
 
+import { join } from 'node:path';
 import { defineConfig } from 'eslint/config';
 import js from '@eslint/js';
-import tseslint from 'typescript-eslint';
+import { configs as tsConfigs } from 'typescript-eslint';
 import { createNodeResolver, flatConfigs as importXConfigs } from 'eslint-plugin-import-x';
-import sonarjs from 'eslint-plugin-sonarjs';
+import { configs as sonarConfigs } from 'eslint-plugin-sonarjs';
 import noNull from 'eslint-plugin-no-null';
 import podmanDesktop from '@podman-desktop/eslint-config';
 import globals from 'globals';
@@ -50,10 +51,10 @@ export default defineConfig([
     files: ['**/*.{ts,tsx}'],
     extends: [
       js.configs.recommended,
-      tseslint.configs.recommended,
+      tsConfigs.recommended,
       importXConfigs.recommended,
       importXConfigs.typescript,
-      sonarjs.configs.recommended,
+      sonarConfigs.recommended,
     ],
     languageOptions: {
       parserOptions: {
@@ -101,6 +102,14 @@ export default defineConfig([
       '@typescript-eslint/no-floating-promises': 'off',
       '@typescript-eslint/no-empty-function': 'off',
       'no-undef': 'off',
+    },
+  },
+  {
+    files: ['packages/frontend/**/*.svelte'],
+    settings: {
+      'import-x/resolver': {
+        typescript: { project: join(import.meta.dirname, 'packages/frontend/tsconfig.json') },
+      },
     },
   },
 ]);
